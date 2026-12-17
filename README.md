@@ -68,7 +68,7 @@ Through the same company I also built the frontend for client projects such as *
 
 ### LeetCode
 
-[![LeetCode](https://leetcard.jacoblin.cool/SEU_USER?theme=dark&ext=heatmap)](https://leetcode.com/u/rafaelss33k)
+[![LeetCode](https://leetcard.jacoblin.cool/rafaelss33k?theme=dark&ext=heatmap)](https://leetcode.com/u/rafaelss33k)
 
 ### Right now
 
