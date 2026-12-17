@@ -66,6 +66,10 @@ Through the same company I also built the frontend for client projects such as *
 - **[me](https://github.com/rafael-urei/me)**: my portfolio. SvelteKit and Svelte 5, a Three.js/Threlte scene, Portuguese and English versions, swipe navigation on touch screens.
 - **[blackhole](https://github.com/rafael-urei/blackhole)**: 3D experiments with Threlte and Three.js.
 
+### LeetCode
+
+[![LeetCode](https://leetcard.jacoblin.cool/SEU_USER?theme=dark&ext=heatmap)](https://leetcode.com/u/SEU_USER)
+
 ### Right now
 
 - Looking for my next role: frontend, design engineer or React Native. Remote, hybrid anywhere in Brazil, or on-site in Brasília.
